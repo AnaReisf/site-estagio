@@ -1,0 +1,142 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: rgb(108, 204, 170);
+  }
+
+  header {
+    color: white;
+    padding: 40px 50px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .circle-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    display: block;
+    margin: 0 auto;
+    
+  }
+  h1,h2,h4 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: rgb(35, 78, 35);
+    text-align: center;
+    
+    }
+
+  p, h3, ul, li{
+    color:white
+  }
+
+  main {
+    background-color: rgb(108, 204, 170);
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  .post {
+    background-color:forestgreen;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.2s;
+  }
+
+  .post:hover {
+    transform: translateY(-5px);
+  }
+
+  .post h2 {
+    margin-top: 0;
+    color: #07500c;
+    font-size: 1.8rem;
+  }
+
+  .post p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+
+  footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    background-color: darkgreen;
+    font-size: 0.9rem;
+  }
+  .img-centralizada {
+    display: block;
+    margin: 0 auto;
+    width: 450px;
+    gap: 150px; 
+
+  }
+  
+  .carousel-inner img {
+    height: 450px;
+    object-fit: cover;
+  }
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+li {
+  margin-bottom: 15px;}
+  .card {
+  border:#021104;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(6, 1, 1, 0.1);
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.02);
+    }
+.card-body {
+  background-color:forestgreen;
+  border-radius: 20px;
+  color:white;
+}
+.icon {
+  font-size: 32px;
+  color: #4caf50;
+  margin-right: 10px;}
+
+.link-bio img{
+  width: 200px;
+  height: 200px;
+  border: solid 1px rgb(10, 92, 10);
+  border-radius: 50px;
+}
+.link-bio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  background-color: #021104;
+  margin: 40px auto;
+  gap: 20px
+}
+.link-bio h1{
+  font-size: 40px;
+}
+.link-bio a{
+  background-color: forestgreen;
+  color:white;
+  padding: 15px;
+  text-decoration: none;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 20px;
+  font-weight: bold;
+}
